@@ -1,0 +1,150 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 15px;
+}
+
+/* App Card */
+.app {
+  width: 100%;
+  max-width: 420px;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  padding: 25px;
+  color: black;
+  border: 4px groove #764ba2;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+}
+
+/* Heading */
+.app h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 29px;
+}
+
+/* Input */
+.input-box {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.input-box input {
+  flex: 1;
+  padding: 12px 15px;
+  border-radius: 10px;
+  border: 2px groove  #764ba2;
+  outline: none;
+  font-size: 14px;
+}
+
+.input-box button {
+  background: #00f2fe;
+  border: 2px groove #764ba2;
+  border-radius: 10px;
+  padding: 0 18px;
+  font-size: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.input-box button:hover {
+  background: #4facfe;
+  transform: scale(1.05);
+}
+
+/* Task List */
+ul {
+  list-style: none;
+}
+
+li {
+  background: rgba(255,255,255,0.2);
+  padding: 12px 14px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+  animation: fadeIn 0.4s ease;
+  gap: 10px;
+}
+
+li span {
+  font-size: 14px;
+  cursor: pointer;
+  word-break: break-word;
+  flex: 1;
+}
+
+li.completed span {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+/* Actions */
+.actions {
+  display: flex;
+  flex-shrink: 0;
+}
+
+.actions button {
+  background: none;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+  margin-left: 6px;
+  transition: 0.2s;
+}
+
+.actions button:hover {
+  transform: scale(1.2);
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  margin-top: 15px;
+  font-size: 15px;
+  opacity: 0.8;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* 📱 Mobile */
+@media (max-width: 480px) {
+  .app {
+    padding: 20px;
+  }
+
+  .app h1 {
+    font-size: 25px;
+  }
+
+  .input-box button {
+    padding: 0 14px;
+  }
+}
+
+/* 📱 Tablet */
+@media (min-width: 481px) and (max-width: 768px) {
+  .app {
+    max-width: 500px;
+  }
+}
